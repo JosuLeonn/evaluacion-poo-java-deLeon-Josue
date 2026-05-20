@@ -1,4 +1,4 @@
-package edu.cecade.tareas.respositorio;
+package edu.cecade.tareas.repositorio;
 
 public class RepositoriTareas{
 }

@@ -1,4 +1,9 @@
 package edu.cecade.tareas.modelo;
+import edu.cecade.tareas.modelo.User;
+public class Student extends User {
 
-public class Student {
+    public Student() {
+        super();
+
+    }
 }
